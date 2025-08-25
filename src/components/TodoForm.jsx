@@ -15,21 +15,25 @@ function TodoForm() {
   }
 
   return (
-    <form className="flex shadow-lg rounded-lg overflow-hidden" onSubmit={add}>
-      <input
-        type="text"
-        placeholder="✍️ Write your task..."
-        className="w-full px-4 py-2 outline-none bg-white/20 text-white placeholder-gray-300"
-        value={todo}
-        onChange={(e) => setTodo(e.target.value)}
-      />
-      <button
-        type="submit"
-        className="px-5 py-2 bg-green-600 hover:bg-green-700 transition font-semibold text-white"
-      >
-        Add
-      </button>
-    </form>
+    <form  
+  className="flex w-full max-w-md mx-auto px-2 sm:px-4" 
+  onSubmit={add}
+>
+  <input
+    type="text"
+    placeholder="✍️ Write your task..."
+    className="flex-1 border border-black/10 rounded-l-lg px-3 outline-none duration-150 bg-white/20 py-2 text-sm sm:text-base"
+    value={todo}
+    onChange={(e) => setTodo(e.target.value)}
+  />
+  <button 
+    type="submit" 
+    className="rounded-r-lg px-3 sm:px-5 py-2 bg-green-600 hover:bg-green-700 text-white shrink-0 text-sm sm:text-base"
+  >
+    Add
+  </button>
+</form>
+
   )
 }
 
